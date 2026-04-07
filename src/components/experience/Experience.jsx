@@ -10,26 +10,26 @@ const Experience = () => {
 
       <div className="container experience__container">
         <div className="experience__forntend">
-          <h3>FRONTEND DEVELOPMENT</h3>
+          <h3>DATASCIENCE</h3>
           <div className="experience__content">
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>HTML</h4>
+            <h4>PYTHON</h4>
             <small className='text-light'>EXPERIENCE</small>
             </div>
             </article>
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-              <h4>CSS</h4>
+              <h4>NUMPY</h4>
             <small className='text-light'>EXPERIENCE</small>
             </div>
             </article>
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>JAVASCRIPT</h4>
+            <h4>PANDAS</h4>
             <small className='text-light'>EXPERIENCE</small>
             </div>
             </article>
@@ -43,7 +43,7 @@ const Experience = () => {
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>REACT</h4>
+            <h4>MACHINE LEARNING</h4>
             <small className='text-light'>EXPERIENCE</small>
             </div>
             </article>
@@ -61,11 +61,20 @@ const Experience = () => {
             <small className='text-light'>Intermediate</small>
             </div>
             </article> */}
+
+            <article className='experience__details'>
+            <BsPatchCheckFill className='experience__details-icon' />
+            <div>
+            <h4>DATA ANALYSIS</h4>
+            <small className='text-light'>EXPERIENCE</small>
+            </div>
+            </article>
+
             </div>
         </div>
 {/* ==================== END OF FRONTEND ============================ */}
         <div className="experience__backend">
-        <h3>BACKEND DEVELOPEMENT</h3>
+        <h3>DATA VISUALIZATION</h3>
           <div className="experience__content">
             {/* <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
@@ -84,7 +93,7 @@ const Experience = () => {
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>MySQL</h4>
+            <h4>MATPLOTLIB</h4>
             <small className='text-light'>INTERMEDIATE</small>
             </div>
             </article>
@@ -105,7 +114,7 @@ const Experience = () => {
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>NODE JS</h4>
+            <h4>SEABORN</h4>
             <small className='text-light'>INTERMEDIATE</small>
             </div>
             </article>
@@ -121,20 +130,20 @@ const Experience = () => {
 {/* ==================== END OF BACKEND ============================ */}
 
         <div className="experience__Technologies">
-          <h3>TECHNOLOGIES</h3>
+          <h3>DATABASE & TOOLS</h3>
           <div className="experience__content">
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>GIT & GITHUB</h4>
+            <h4>MYSQL</h4>
             <small className='text-light'>EXPERIENCE</small>
             </div>
             </article>
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-              <h4>DOCKER</h4>
-            <small className='text-light'>BEGGINER</small>
+              <h4>GIT & GITHUB</h4>
+            <small className='text-light'>BEGINER</small>
             </div>
             </article>
             {/* <article className='experience__details'>
@@ -171,12 +180,12 @@ const Experience = () => {
 {/* ==================== END OF Technologies ============================ */}
         
 <div className="experience__Lnaguages">
-          <h3>LANGUAGES</h3>
+          <h3>WEB DEVELOPMENT</h3>
           <div className="experience__content">
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>C PROGRAMMING</h4>
+            <h4>HTML</h4>
             <small className='text-light'>INTERMEDIATE</small>
             </div>
             </article>
@@ -190,7 +199,7 @@ const Experience = () => {
             <article className='experience__details'>
             <BsPatchCheckFill className='experience__details-icon' />
             <div>
-            <h4>PYTHON PROGRAMMING</h4>
+            <h4>CSS</h4>
             <small className='text-light'>INTERMEDIATE</small>
             </div>
             </article>
@@ -215,6 +224,20 @@ const Experience = () => {
             <small className='text-light'>Intermediate</small>
             </div>
             </article> */}
+            <article className='experience__details'>
+            <BsPatchCheckFill className='experience__details-icon' />
+            <div>
+            <h4>JAVASCRIPT</h4>
+            <small className='text-light'>INTERMEDIATE</small>
+            </div>
+            </article>
+            <article className='experience__details'>
+            <BsPatchCheckFill className='experience__details-icon' />
+            <div>
+            <h4>REACT</h4>
+            <small className='text-light'>INTERMEDIATE</small>
+            </div>
+            </article>
           </div>
         </div>
 

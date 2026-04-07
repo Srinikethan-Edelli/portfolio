@@ -1,8 +1,7 @@
 import React from 'react'
 import './about.css'
-import ME from '../../assets/achyuth_side_pic2.jpg'
+import ME from '../../assets/Rohith.jpeg'
 import {FaAward} from 'react-icons/fa'
-import {FiUser} from 'react-icons/fi'
 import {VscFolderLibrary} from 'react-icons/vsc'
 
 const About = () => {
@@ -13,7 +12,7 @@ const About = () => {
 
       <div className="container about__container">
         <div className="about__me">
-          <img src={ME} alt="About Image" />
+          <img src={ME} alt="About" />
         </div>
         <div className="about__content">
           <div className="about__cards">
@@ -33,7 +32,13 @@ const About = () => {
               <small>2 PROJECTS</small>
             </article>
           </div>
-          <p>Coming from a background in design, I love creating pages where I’m able to actually create enjoyable interactions and experiences for everyone!I possess potential across a wide range of technical skills, including programming languages such as Python, C as well as expertise in utilizing tools and frameworks such as Git, Docker for efficient project development and collaboration. Familiarity with database management systems, including SQL. Possess a strong understanding of networking protocols, web development technologies (HTML/CSS, JavaScript, React).
+          <p>I am a passionate Data Science enthusiast with a strong foundation in Python, Pandas, NumPy, and Machine Learning. I enjoy working with real-world data, performing data analysis, and building predictive models to solve practical problems.
+
+I have developed projects like Train Route Analysis, where I predicted journey duration using Linear Regression and handled real-world challenges such as data cleaning and time-based inconsistencies.
+
+In addition to Data Science, I have basic knowledge of Full Stack Development using HTML, CSS, JavaScript, React, and Django. I am also familiar with tools like Git and SQL for efficient development and data management.
+
+I am highly motivated to continuously learn and apply my skills to build impactful and data-driven solutions.
             </p>
             <a href="#contact" className='btn btn-primary'>LET's CONNECT</a>
         </div>

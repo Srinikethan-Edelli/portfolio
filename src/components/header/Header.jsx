@@ -1,7 +1,7 @@
 import React from 'react'
 import './header.css'
 import CTA from './CTA'
-import ME from '../../assets/main_pf.png'
+import ME from '../../assets/R2R.png'
 import HeaderSocial from './HeaderSocials'
 const Header = () => {
   return (
@@ -9,8 +9,8 @@ const Header = () => {
     <header>
       <div className="container header__container">
         <h5>HELLO I'm</h5>
-        <h1>ACHYUTHA REDDY</h1>
-        <h5 class ='text-light' >FULL STACK DEVELOPER</h5>
+        <h1>SRINIKETHAN EDELLI</h1>
+        <h5 class ='text-light' >DATASCIENCE ENTHUSIAST</h5>
         <CTA />
         <HeaderSocial />
 

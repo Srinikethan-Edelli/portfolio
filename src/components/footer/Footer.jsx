@@ -5,16 +5,15 @@ import {AiFillLinkedin} from 'react-icons/ai'
 // import {AiFillGithub} from 'react-icons/ai'
 import {AiOutlineTwitter} from 'react-icons/ai'
 import {AiOutlineMail} from 'react-icons/ai'
-import {SiHashnode} from 'react-icons/si'
-import {FaDocker} from 'react-icons/fa'
+import { FaGithub } from 'react-icons/fa'
 
 
 const Footer = () => {
   return (
     <footer>
-      <a href="#" className='footer__logo'>ACHYUTH</a>
+      <a href="#srinikethan" className='footer__logo'>SRINIKETHAN EDELLI</a>
       <ul className="permalinks">
-        <li><a href="#">HOME</a></li>
+        <li><a href="#home">HOME</a></li>
         <li><a href="#about">ABOUT</a></li>
         <li><a href="#experience">EXPERIENCE</a></li>
         {/* <li><a href="#portfolio">PORTFOLIO</a></li> */}
@@ -23,15 +22,15 @@ const Footer = () => {
       </ul>
       <div className="footer__socials">
 {/*         <a href="https://github.com/Achyutha-reddy"><AiFillGithub /></a> */}
-        <a href="https://x.com/Achyutha_Reddie"><AiOutlineTwitter /></a>
-        <a href="https://www.linkedin.com/in/achyuth-reddy-4bb9802a3/"><AiFillLinkedin /></a>
-        <a href="https://mail.google.com/mail/u/1/#inbox"><AiOutlineMail /></a>
+        <a href="https://x.com/Rohith2413"><AiOutlineTwitter /></a>
+        <a href="www.linkedin.com/in/srinikethan-edelli-6610782b7"><AiFillLinkedin /></a>
+        <a href="mailto:srinikethan2413@gmail.com"><AiOutlineMail /></a>
         {/* <a href=""><SiHashnode /></a> */}
-        <a href="https://hub.docker.com/u/achyuthareddy18"><FaDocker /></a>
+        <a href="https://github.com/"><FaGithub /></a>
 
       </div>
       <div className="footer__copyright">
-        <small>&copy;Achyuth. All Rights Reserved.</small>
+        <small>&copy;Srinikethan. All Rights Reserved.</small>
       </div>
     </footer>
   )

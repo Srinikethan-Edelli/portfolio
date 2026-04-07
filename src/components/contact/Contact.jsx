@@ -13,8 +13,8 @@ const Contact = () => {
     e.preventDefault();
 
     emailjs
-      .sendForm('service_2em683p', 'template_5dvmq0e', form.current, {
-        publicKey: 'ctW_GbS4ulYuqjcrE',
+      .sendForm('service_d81n56z', 'template_7km1uah', form.current, {
+        publicKey: 'ewVaw_5KAg-e4gzok',
       })
       .then(
         () => {
@@ -35,20 +35,20 @@ const Contact = () => {
           <artical className="contact__option">
           <MdOutlineEmail className='contact__option-icon' />
           <h4>EMAIL</h4>
-          <h6>achyuthareddyborampeta@gmail.com</h6>
-          <a href="mailto:achyuthareddyborampeta@gmail.com" target="_blank">SEND A MESSAGE</a>
+          <h6>srinikethan2413@gmail.com</h6>
+          <a href="mailto:srinikethan2413@gmail.com" target="_blank" rel="noreferrer">SEND A MESSAGE</a>
           </artical>
           <artical className="contact__option">
           <AiOutlineTwitter className='contact__option-icon'/>
           <h4>TWITTER</h4>
-          <h5>Achyutha_Reddie</h5>
-          <a href="https://x.com/Achyutha_Reddie" target="_blank">SEND A MESSAGE</a>
+          <h5>Srinikethan_Edelli</h5>
+          <a href="https://x.com/Rohith2413" target="_blank" rel="noreferrer">SEND A MESSAGE</a>
           </artical>
           <artical className="contact__option">
           <AiFillLinkedin className='contact__option-icon'/>
           <h4>LINKEDIN</h4>
-          <h5>ACHYUTH REDDY</h5>
-          <a href="https://www.linkedin.com/in/achyuth-reddy-4bb9802a3/" target="_blank">SEND A MESSAGE</a>
+          <h5>SRINIKETHAN EDELLI</h5>
+          <a href="https://www.linkedin.com/in/srinikethan-edelli-6610782b7/" target="_blank" rel="noopener noreferrer">SEND A MESSAGE</a>
           </artical>
         </div>
         <form ref={form} onSubmit={sendEmail}>

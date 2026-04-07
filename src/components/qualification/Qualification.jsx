@@ -37,7 +37,7 @@ const Qualification = () => {
                     <div className="qualification__data">
                         <div>
                             <h3 className="qualification__title">SSC</h3>
-                            <span className="qualifiaction__subtitle">REVATHI HIGH SCHOOL</span>
+                            <span className="qualifiaction__subtitle">JAWAHAR VIDYAMANDIR HIGH SCHOOL</span>
                             <div className="qualification__calender">
                                 <i className="uil uil-calender-alt"></i>2018-2019
                             </div>
@@ -69,10 +69,10 @@ const Qualification = () => {
                     <div className="qualification__data">
                         <div>
                             <h3 className="qualification__title">GRADUATION</h3>
-                            <span className="qualifiaction__subtitle">VIDYA JYOTHI INSTITUTE OF TECHNOLOGY</span>
-                            <span className="qualifiaction__subtitle"><h5>(COMPUTER SCIENCE AND ENGINEERING)</h5></span>
+                            <span className="qualifiaction__subtitle">SATAVAHANA UNIVERSITY</span>
+                            <span className="qualifiaction__subtitle"><h5>(BACHELORS OF DATASCIENCE)</h5></span>
                             <div className="qualification__calender">
-                                <i className="uil uil-calender-alt"></i>2021-2026
+                                <i className="uil uil-calender-alt"></i>2021-2025
                             </div>
                         </div>
 
